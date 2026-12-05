@@ -1,0 +1,12 @@
+# 知识资产声明 —— novel-reader 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: novel-reader
+role: 基于同名网络小说改编的 Tkinter 纯文字视觉小说游戏。
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
